@@ -16,7 +16,7 @@ const Home = () => {
                     <div className="hero-copy">
                         <h1 className="hero-title u-cursorText">Shreya<br />Reshamwala</h1>
                         <p className="hero-sub u-cursorText">
-                            New York-based fullstack software engineer. I love to create and build &mdash; software,
+                            Fullstack software engineer based in San Francisco. I love to create and build &mdash; software,
                             math, and a little bit of art.
                         </p>
                         <Link className="page-cta u-pointer" to="/about-me">About Me</Link>
